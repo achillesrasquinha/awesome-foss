@@ -31,6 +31,9 @@
 - [Apache OpenOffice](https://www.openoffice.org/)
 - KOffice
 
+#### Recipe Managers & Cooking
+- [Annapurna](https://github.com/ShashankS1011/Annapurna) - Offline-first, zero-tracker native Android family cookbook, 7-day meal planner, and hands-free kitchen assistant.
+
 #### Project Management
 - [ProjectLibre](http://www.projectlibre.org/)
 
